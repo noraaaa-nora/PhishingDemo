@@ -54,3 +54,5 @@ To mitigate the risks associated with the credential harvesting vectors demonstr
 1. **Cryptographic Gateway Records:** Strict deployment of SPF, DKIM, and DMARC parameters to auto-drop spoofed email structures.
 2. **Multi-Factor Authentication (MFA):** Implementation of out-of-band hardware tokens to render static captured credentials useless.
 3. **Domain Verification Verification:** Training users to verify Top-Level Domain (TLD) roots and active SSL certificates prior to authentication.
+
+A controlled VAPT simulation of credential harvesting on a cloned login interface for the Siri Course. Interactive case study available at: https://phishresearch-fsjfhsyg.manus.space/
